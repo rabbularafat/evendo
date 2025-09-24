@@ -1,0 +1,48 @@
+/*============================================ 
+# Template Name: Evendo
+# Version: 1.0
+# Date: 22-01-2025
+# Author: pixelaxis
+# Author URI: https://themeforest.net/user/pixelaxis/portfolio
+# Description: Evendo - Event & Conference Website
+============================================*/
+
+/*============================================ 
+======== Table of Css Content =========
+# Typography
+# Normalize 
+# Global style
+# Header Area
+# Banner Area
+# Section Area
+# Footer Area
+============================================*/
+
+// CSS Plugin import
+@use "../css/bootstrap.min.css";
+@use "../css/plugins/fontawesome.min.css";
+@use "../css/plugins/magnific-popup.css";
+@use "../css/plugins/swiper.min.css";
+@use "../css/plugins/splitting.min.css";
+@use "../css/plugins/jquery-ui-min.css";
+@use "../css/plugins/odometer-min.css";
+@use "../css/plugins/select2.min.css";
+@use "../css/plugins/animate.css";
+@use "../css/plugins/phosphor-icons.min.css";
+
+// Scss main
+@use "main/_variable" as *;
+@use "main/_typography" as *;
+@use "main/_global" as *;
+
+// Scss Pages
+@use "pages/_navbar" as *;
+@use "pages/_footer" as *;
+@use "pages/_section" as *;
+
+
+
+
+
+
+

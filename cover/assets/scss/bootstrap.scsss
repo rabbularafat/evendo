@@ -1,0 +1,24 @@
+// Adjust the base spacer value to increase margin/padding
+$spacer: 1rem !default; // You can set this to a larger value (e.g., 2rem or 3rem)
+
+// Initialize spacers map
+$spacers: (
+  0: 0,
+) !default;
+
+// Generate spacers dynamically from 1 to 20 with increased increments
+@for $i from 1 through 20 {
+  $spacers: map-merge(
+    (
+      $i: (
+        $spacer * $i * 0.25,
+      ),
+    ),
+    $spacers
+  );
+}
+
+$enable-negative-margins: true;       // Enables generation of negative margin utilities.
+
+// Import Bootstrap SCSS files
+@import "node_modules/bootstrap/scss/bootstrap";
